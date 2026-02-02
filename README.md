@@ -1,4 +1,4 @@
-# Insta-Breaker
+apt update && apt upgrade# Insta-Breaker
 
 Insta-Breaker is a tool designed for automated login attempts on Instagram using a username and a file containing multiple passwords. It is intended for ethical use only, such as testing the security of your own Instagram account.
 
